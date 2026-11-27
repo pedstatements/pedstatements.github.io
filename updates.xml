@@ -391,6 +391,7 @@
   </statement>
   <statement ID="contraceptive-care">
     <update Date="2025-09-23">Updated to note that subdermal implants are now available in Canada and recommended alongside other LARCs.</update>
+    <update Date="2026-10-01">Updated references without significant change to content.</update>
   </statement>
   <statement ID="fever-in-the-returning-child-traveller">
     <update Date="2023-12-01">Updated links to resources and removed link to retired statement on preventing insect bites.</update>
@@ -551,7 +552,7 @@
     <update />
   </statement>
   <statement ID="pharmacare">
-    <update />
+    <update Date="2026-11-26">Updated CADTH's name to CDA.</update>
   </statement>
   <statement ID="asd-diagnostic-assessment">
     <update />
@@ -683,7 +684,7 @@
     <update />
   </statement>
   <statement ID="protecting-children-and-adolescents-against-the-risks-of-vaping">
-    <update />
+    <update Date="2026-11-25">Noted vaping use pleateuing since 2019 and softens the language around safety and effectivness concerns with bupropion and varenicline.</update>
   </statement>
   <statement ID="non-ige-mediated-food-allergy-evaluation-and-management">
     <update />
