@@ -50,7 +50,7 @@
     <hasupdates>no</hasupdates>
     <changed>02-Feb-21</changed>
     <Committee>Infectious Diseases and Immunization Committee</Committee>
-    <DOI>10.1093/pch/19.5.261 </DOI>
+    <DOI>10.1093/pch/19.5.261</DOI>
     <kwrd>AOM</kwrd>
     <kwrd>C difficile</kwrd>
     <kwrd>E coli</kwrd>
@@ -68,7 +68,7 @@
     <changed>30-Nov-21</changed>
     <Committee>Acute Care Committee</Committee>
     <Committee>Drug Therapy Committee</Committee>
-    <DOI>10.1093/pch/19.9.485 </DOI>
+    <DOI>10.1093/pch/19.9.485</DOI>
     <kwrd>Respiratory distress</kwrd>
     <kwrd>RSV</kwrd>
     <kwrd>URTI</kwrd>
@@ -113,7 +113,7 @@
     <hasupdates>no</hasupdates>
     <changed>02-Feb-21</changed>
     <Committee>Infectious Diseases and Immunization Committee</Committee>
-    <DOI>10.1093/pch/21.1.39 </DOI>
+    <DOI>10.1093/pch/21.1.39</DOI>
     <kwrd>AOM</kwrd>
     <kwrd>MEE</kwrd>
     <kwrd>OME</kwrd>
@@ -129,7 +129,7 @@
     <hasupdates>no</hasupdates>
     <changed>02-Mar-22</changed>
     <Committee>Fetus and Newborn Committee</Committee>
-    <DOI>10.1093/pch/21.3.155 </DOI>
+    <DOI>10.1093/pch/21.3.155</DOI>
     <kwrd>Apnea</kwrd>
     <kwrd>Bradycardia</kwrd>
     <kwrd>Desaturation</kwrd>
@@ -162,7 +162,7 @@
     <hasupdates>no</hasupdates>
     <changed>24-Feb-23</changed>
     <Committee>Adolescent Health Committee</Committee>
-    <DOI>10.1093/pch/pxx017 </DOI>
+    <DOI>10.1093/pch/pxx017
     <kwrd>Adolescents</kwrd>
     <kwrd>CUD</kwrd>
     <kwrd>CWS</kwrd>
@@ -179,7 +179,7 @@
     <hasupdates>yes</hasupdates>
     <changed>09-Mar-26</changed>
     <Committee>Acute Care Committee</Committee>
-    <DOI>10.1093/pch/pxx019 </DOI>
+    <DOI>10.1093/pch/pxx019</DOI>
     <kwrd>Corticosteroids</kwrd>
     <kwrd>Croup</kwrd>
     <kwrd>Dexamethasone</kwrd>
@@ -195,7 +195,7 @@
     <hasupdates>no</hasupdates>
     <changed>16-Nov-20</changed>
     <Committee>Fetus and Newborn Committee</Committee>
-    <DOI>10.1093/pch/pxx023 </DOI>
+    <DOI>10.1093/pch/pxx023</DOI>
     <kwrd>Chorioamnionitis</kwrd>
     <kwrd>Early-onset sepsis</kwrd>
     <kwrd>Group B streptococcus</kwrd>
@@ -211,7 +211,10 @@
     <changed>03-Mar-23</changed>
     <Committee>Bioethics Committee</Committee>
     <DOI>10.1093/pch/pxx096</DOI>
-    <kwrd>Beneficence, COI, Gifting, Non-maleficence</kwrd>
+    <kwrd>Beneficence</kwrd>
+    <kwrd>COI</kwrd>
+    <kwrd>Gifting</kwrd>
+    <kwrd>Non-maleficence</kwrd>
   </statement>
   <statement>
     <name>Counselling and management for anticipated extremely preterm birth</name>
@@ -264,7 +267,7 @@
     <hasupdates>yes</hasupdates>
     <changed>03-Oct-25</changed>
     <Committee>Community Paediatrics Committee</Committee>
-    <DOI>10.1093/pch/pxx165 </DOI>
+    <DOI>10.1093/pch/pxx165</DOI>
     <kwrd>Dimeticone solution</kwrd>
     <kwrd>Head lice</kwrd>
     <kwrd>Infestations</kwrd>
@@ -365,7 +368,7 @@
     <hasupdates>no</hasupdates>
     <changed>11-Jan-24</changed>
     <Committee>Adolescent Health Committee</Committee>
-    <DOI>10.1093/pch/pxy133 </DOI>
+    <DOI>10.1093/pch/pxy133</DOI>
     <kwrd>AN</kwrd>
     <kwrd>EDs</kwrd>
     <kwrd>Paediatrics</kwrd>
@@ -380,7 +383,7 @@
     <hasupdates>no</hasupdates>
     <changed>11-Jan-24</changed>
     <Committee>Hospital Paediatrics Section</Committee>
-    <DOI>10.1093/pch/pxx193 </DOI>
+    <DOI>10.1093/pch/pxx193</DOI>
     <kwrd>G-tube</kwrd>
     <kwrd>ICF</kwrd>
     <kwrd>Shared decision-making</kwrd>
@@ -396,7 +399,7 @@
     <Committee>Fetus and Newborn Committee</Committee>
     <DOI>10.1093/pch/pxy028</DOI>
     <kwrd>Hypoxic-ischemic encephalopathy</kwrd>
-    <kwrd>Therapeutic hypothermia </kwrd>
+    <kwrd>Therapeutic hypothermia</kwrd>
   </statement>
   <statement>
     <name>Human papillomavirus vaccine for children and adolescents</name>
@@ -407,9 +410,9 @@
     <hasupdates>no</hasupdates>
     <changed>02-Feb-21</changed>
     <Committee>Infectious Diseases and Immunization Committee</Committee>
-    <DOI>10.1093/pch/pxx179 </DOI>
+    <DOI>10.1093/pch/pxx179</DOI>
     <kwrd>HPV</kwrd>
-    <kwrd>Vaccine </kwrd>
+    <kwrd>Vaccine</kwrd>
   </statement>
   <statement>
     <name>Contraceptive care for Canadian youth</name>
@@ -533,7 +536,7 @@
     <hasupdates>yes</hasupdates>
     <changed>27-May-24</changed>
     <Committee>Infectious Diseases and Immunization Committee</Committee>
-    <DOI>10.1093/pch/pxy131 </DOI>
+    <DOI>10.1093/pch/pxy131</DOI>
     <kwrd>Health communication</kwrd>
     <kwrd>Vaccine acceptance</kwrd>
     <kwrd>Vaccine education</kwrd>
@@ -603,7 +606,7 @@
     <shortlink>salmonella-infections-in-canadian-children</shortlink>
     <posted>03-Dec-18</posted>
     <Reaffirmed>21-Nov-24</Reaffirmed>
-    <updated>22-Sep-2025</updated>
+    <updated>22-Sep-25</updated>
     <hasupdates>yes</hasupdates>
     <changed>22-Sep-2025</changed>
     <Committee>Infectious Diseases and Immunization Committee</Committee>
@@ -666,7 +669,7 @@
     <hasupdates>no</hasupdates>
     <changed>05-May-21</changed>
     <Committee>Acute Care Committee</Committee>
-    <DOI>10.1093/pch/16.3.177 </DOI>
+    <DOI>10.1093/pch/16.3.177</DOI>
     <kwrd>Children</kwrd>
     <kwrd>Emergency</kwrd>
     <kwrd>Gastroenteritis</kwrd>
@@ -683,7 +686,7 @@
     <hasupdates>no</hasupdates>
     <changed>15-Nov-20</changed>
     <Committee>Allergy Section</Committee>
-    <DOI>10.1093/pch/pxy195 </DOI>
+    <DOI>10.1093/pch/pxy195</DOI>
     <kwrd>Allergy prevention</kwrd>
     <kwrd>Eczema</kwrd>
     <kwrd>Food allergy</kwrd>
@@ -697,7 +700,7 @@
     <hasupdates>no</hasupdates>
     <changed>15-Nov-20</changed>
     <Committee>Infectious Diseases and Immunization Committee</Committee>
-    <DOI>10.1093/pch/pxz039 </DOI>
+    <DOI>10.1093/pch/pxz039</DOI>
     <kwrd>Chemoprophylaxis</kwrd>
     <kwrd>Group A streptococcus</kwrd>
     <kwrd>Necrotizing fasciitis</kwrd>
@@ -758,7 +761,7 @@
     <hasupdates>no</hasupdates>
     <changed>15-Nov-20</changed>
     <Committee>Infectious Diseases and Immunization Committee</Committee>
-    <DOI>10.1093/pch/pxz082 </DOI>
+    <DOI>10.1093/pch/pxz082</DOI>
     <kwrd>Hygiene</kwrd>
     <kwrd>Immunocompromise</kwrd>
     <kwrd>Safety</kwrd>
@@ -790,7 +793,7 @@
     <hasupdates>no</hasupdates>
     <changed>15-Nov-20</changed>
     <Committee>Paediatric Environmental Health Section</Committee>
-    <DOI>10.1093/pch/pxz080 </DOI>
+    <DOI>10.1093/pch/pxz080</DOI>
     <kwrd>Blood lead levels</kwrd>
     <kwrd>Cognitive deficit</kwrd>
     <kwrd>Lead exposures</kwrd>
@@ -852,13 +855,13 @@
     <hasupdates>yes</hasupdates>
     <changed>26-Nov-26</changed>
     <Committee>Paediatric Drugs and Therapeutics Task Force</Committee>
-    <DOI>10.1093/pch/pxz176 </DOI>
+    <DOI>10.1093/pch/pxz176</DOI>
     <kwrd>Pharmacare</kwrd>
     <kwrd>Paediatric Pharmaceuticals</kwrd>
     <kwrd>Drug Insurance</kwrd>
     <kwrd>Pharmaceutical Economics</kwrd>
     <kwrd>Drug Costs</kwrd>
-    <kwrd>Child Health Services </kwrd>
+    <kwrd>Child Health Services</kwrd>
   </statement>
   <statement>
     <name>Standards of diagnostic assessment for autism spectrum disorder</name>
@@ -948,7 +951,7 @@
     <hasupdates>yes</hasupdates>
     <changed>28-Mar-25</changed>
     <Committee>Fetus and Newborn Committee</Committee>
-    <DOI>10.1093/pch/pxz134 </DOI>
+    <DOI>10.1093/pch/pxz134</DOI>
     <kwrd>Dextrose gel</kwrd>
     <kwrd>Hypoglycemia</kwrd>
     <kwrd>Newborn</kwrd>
@@ -963,7 +966,7 @@
     <hasupdates>no</hasupdates>
     <changed>02-Feb-21</changed>
     <Committee>Nutrition and Gastroenterology Committee</Committee>
-    <DOI>10.1093/pch/pxz148 </DOI>
+    <DOI>10.1093/pch/pxz148</DOI>
     <kwrd>Anemia</kwrd>
     <kwrd>Complementary feeding</kwrd>
     <kwrd>Infant nutrition</kwrd>
@@ -1032,7 +1035,7 @@
     <hasupdates>no</hasupdates>
     <changed>15-Nov-20</changed>
     <Committee>Allergy Section</Committee>
-    <DOI>10.1093/pch/pxz179 </DOI>
+    <DOI>10.1093/pch/pxz179</DOI>
     <kwrd>Beta-lactam</kwrd>
     <kwrd>Challenge</kwrd>
     <kwrd>Drug allergy</kwrd>
@@ -1079,7 +1082,7 @@
     <changed>15-Nov-20</changed>
     <Committee>Acute Care Committee</Committee>
     <Committee>Child and Youth Maltreatment Section</Committee>
-    <DOI>10.1093/pch/pxaa019 </DOI>
+    <DOI>10.1093/pch/pxaa019</DOI>
     <kwrd>Ano-genital examination</kwrd>
     <kwrd>Child protection</kwrd>
     <kwrd>Child sexual abuse</kwrd>
@@ -1107,7 +1110,7 @@
     <hasupdates>no</hasupdates>
     <changed>09-Nov-20</changed>
     <Committee>Nutrition and Gastroenterology Committee</Committee>
-    <DOI>10.1093/pch/pxaa032 </DOI>
+    <DOI>10.1093/pch/pxaa032</DOI>
     <kwrd>Children</kwrd>
     <kwrd>Dietary fibre</kwrd>
     <kwrd>Microbiome</kwrd>
@@ -1232,7 +1235,7 @@
     <hasupdates>no</hasupdates>
     <changed>27-May-21</changed>
     <Committee>Infectious Diseases and Immunization Committee</Committee>
-    <DOI>10.1093/pch/19.3.141 </DOI>
+    <DOI>10.1093/pch/19.3.141</DOI>
     <kwrd>Ampicillin</kwrd>
     <kwrd>Antimicrobial resistance</kwrd>
     <kwrd>Cephalosporin</kwrd>
@@ -1250,7 +1253,7 @@
     <hasupdates>no</hasupdates>
     <changed>03-Nov-20</changed>
     <Committee>Community Paediatrics Committee</Committee>
-    <DOI>10.1093/pch/pxaa105 </DOI>
+    <DOI>10.1093/pch/pxaa105</DOI>
     <kwrd>Adverse drug events</kwrd>
     <kwrd>Children with medical complexity</kwrd>
     <kwrd>Medication</kwrd>
@@ -1265,7 +1268,7 @@
     <hasupdates>yes</hasupdates>
     <changed>12-Feb-21</changed>
     <Committee>Adolescent Health Committee</Committee>
-    <DOI>10.1093/pch/pxaa122 </DOI>
+    <DOI>10.1093/pch/pxaa122</DOI>
     <kwrd>Adolescents</kwrd>
     <kwrd>Sexual and reproductive health</kwrd>
     <kwrd>Sexually transmitted infections</kwrd>
@@ -1280,7 +1283,7 @@
     <hasupdates>no</hasupdates>
     <changed>17-Dec-20</changed>
     <Committee>Nutrition and Gastroenterology Committee</Committee>
-    <DOI>10.1093/pch/pxaa118 </DOI>
+    <DOI>10.1093/pch/pxaa118</DOI>
     <kwrd>Breast milk</kwrd>
     <kwrd>Donor milk</kwrd>
     <kwrd>Human milk</kwrd>
@@ -1361,7 +1364,7 @@
     <changed>22-Mar-21</changed>
     <Committee>Acute Care Committee</Committee>
     <Committee>Drug Therapy Committee</Committee>
-    <DOI>10.1093/pch/pxaa139 </DOI>
+    <DOI>10.1093/pch/pxaa139</DOI>
     <kwrd>Adverse event</kwrd>
     <kwrd>Analgesia</kwrd>
     <kwrd>Procedural sedation</kwrd>
@@ -1512,7 +1515,7 @@
     <kwrd>Preschoolers</kwrd>
   </statement>
   <statement>
-    <name>The evaluation and management of neonatal brachial plexus palsy </name>
+    <name>The evaluation and management of neonatal brachial plexus palsy</name>
     <shortlink>neonatal-brachial-plexus-palsy</shortlink>
     <posted>03-Dec-21</posted>
     <Reaffirmed />
@@ -1767,7 +1770,7 @@
     <Committee>Mental and Neurodevelopmental Health Committee</Committee>
     <DOI>10.1093/pch/pxac104</DOI>
     <kwrd>Adolescents</kwrd>
-    <kwrd>Anxiety disordersh</kwrd>
+    <kwrd>Anxiety disorders</kwrd>
     <kwrd>Children</kwrd>
     <kwrd>Mental health</kwrd>
   </statement>
@@ -1790,7 +1793,7 @@
     <kwrd>Treatment</kwrd>
   </statement>
   <statement>
-    <name>Medical management of gastro-esophageal reflux in healthy infants </name>
+    <name>Medical management of gastro-esophageal reflux in healthy infants</name>
     <shortlink>gastro-esophageal-reflux-in-healthy-infants</shortlink>
     <posted>04-Nov-22</posted>
     <Reaffirmed />
@@ -1922,10 +1925,10 @@
     <updated />
     <hasupdates>yes</hasupdates>
     <changed>09-Jun-23</changed>
-    <Committee>Drug Therapy and Hazardous Substances Commitee</Committee>
+    <Committee>Drug Therapy and Hazardous Substances Committee</Committee>
     <DOI>10.1093/pch/pxad002</DOI>
     <kwrd>Adolescents</kwrd>
-    <kwrd>dverse drug reactions</kwrd>
+    <kwrd>adverse drug reactions</kwrd>
     <kwrd>Child</kwrd>
     <kwrd>Pharmacogenetics</kwrd>
     <kwrd>Pharmacogenomics</kwrd>
@@ -2046,7 +2049,7 @@
     <updated></updated>
     <hasupdates>no</hasupdates>
     <changed>23-Apr-24</changed>
-    <Committee>Caring for Kids New to Canada Task Force </Committee>
+    <Committee>Caring for Kids New to Canada Task Force</Committee>
     <DOI>10.1093/pch/pxad054</DOI>
     <kwrd>Children</kwrd>
     <kwrd>Harm</kwrd>
@@ -2200,7 +2203,7 @@
     <changed>20-Aug-24</changed>
     <Committee>Fetus and Newborn Committee</Committee>
     <DOI>10.1093/pch/pxae015</DOI>
-    <kwrd>Breastfeedinge</kwrd>
+    <kwrd>Breastfeeding</kwrd>
     <kwrd>Kangaroo care</kwrd>
     <kwrd>Neurodevelopment</kwrd>
     <kwrd>Skin-to-skin care</kwrd>
@@ -2253,7 +2256,7 @@
     <kwrd>Shared decision-making</kwrd>
   </statement>
   <statement>
-    <name>Diagnosis and management of congenital syphilis – Avoiding missed opportunities </name>
+    <name>Diagnosis and management of congenital syphilis – Avoiding missed opportunities</name>
     <shortlink>congenital-syphilis</shortlink>
     <posted>28-Mar-24</posted>
     <Reaffirmed></Reaffirmed>
@@ -2331,7 +2334,7 @@
     <kwrd>Traumatic head injury due to child maltreatment (THI-CM)</kwrd>
   </statement>
   <statement>
-    <name>Evaluating and caring for children with a suspected learning disorder in community practice </name>
+    <name>Evaluating and caring for children with a suspected learning disorder in community practice</name>
     <shortlink>learning-disorder</shortlink>
     <posted>01-Oct-24</posted>
     <Reaffirmed></Reaffirmed>
@@ -2453,7 +2456,7 @@
     <kwrd>Bilirubin</kwrd>
     <kwrd>Exchange transfusion</kwrd>
     <kwrd>Hemolysis</kwrd>
-    <kwrd>Hyperbilirubinemiarapy</kwrd>
+    <kwrd>Hyperbilirubinemia</kwrd>
     <kwrd>Jaundice</kwrd>
     <kwrd>Neonates</kwrd>
     <kwrd>Phototherapy</kwrd>
@@ -2469,7 +2472,7 @@
     <Committee>Acute Care Committee</Committee>
     <DOI>10.1093/pch/pxaf032</DOI>
     <kwrd>Acute head trauma (AHT)</kwrd>
-    <kwrd>Computed tomography (CT) scan)</kwrd>
+    <kwrd>Computed tomography (CT) scan</kwrd>
     <kwrd>Prevention</kwrd>
     <kwrd>Skull x-rays</kwrd>
     <kwrd>Traumatic brain injury (TBI)</kwrd>
@@ -2730,7 +2733,7 @@
     <kwrd>7 ‘Es’ of injury prevention</kwrd>
     <kwrd>Injury Equity Framework</kwrd>
     <kwrd>Haddon’s Matrixh</kwrd>
-    <kwrd>7Risky play</kwrd>
+    <kwrd>Risky play</kwrd>
     <kwrd>Social determinants of health</kwrd>
   </statement>
   <statement>
@@ -2809,7 +2812,7 @@
     <DOI></DOI>
     <kwrd>CDI</kwrd>
     <kwrd>Colitis</kwrd>
-    <kwrd>CDiarrhea</kwrd>
+    <kwrd>Diarrhea</kwrd>
     <kwrd>Immunocompromise</kwrd>
     <kwrd>Megacolon</kwrd>
     <kwrd>Metronidazole</kwrd>
