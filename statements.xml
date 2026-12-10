@@ -121,23 +121,6 @@
     <kwrd>TM</kwrd>
   </statement>
   <statement>
-    <name>Mental health problems in children with neuromotor disabilities</name>
-    <shortlink>mental-health-problems-neuromotor-disabilities</shortlink>
-    <posted>07-Mar-16</posted>
-    <Reaffirmed>22-Nov-24</Reaffirmed>
-    <updated />
-    <hasupdates>no</hasupdates>
-    <changed>02-Mar-22</changed>
-    <Committee>Mental and Neurodevelopmental Health Committee</Committee>
-    <DOI>10.1093/pch/21.2.93</DOI>
-    <kwrd>CP</kwrd>
-    <kwrd>Disability</kwrd>
-    <kwrd>HRQOL</kwrd>
-    <kwrd>ICF</kwrd>
-    <kwrd>Mental health</kwrd>
-    <kwrd>Spina bifida</kwrd>
-  </statement>
-  <statement>
     <name>Assessment of cardiorespiratory stability using the infant car seat challenge before discharge in preterm infants (&lt;37 weeks' gestational age)</name>
     <shortlink>infant-car-seat-challenge</shortlink>
     <posted>01-Apr-16</posted>
@@ -153,70 +136,6 @@
     <kwrd>ICSC</kwrd>
     <kwrd>Neonate</kwrd>
     <kwrd>PSG</kwrd>
-  </statement>
-  <statement>
-    <name>Strategies to promote smoking cessation among adolescents</name>
-    <shortlink>smoking-cessation</shortlink>
-    <posted>10-May-16</posted>
-    <Reaffirmed>29-Oct-24</Reaffirmed>
-    <updated />
-    <hasupdates>no</hasupdates>
-    <changed>02-Feb-21</changed>
-    <Committee>Adolescent Health Committee</Committee>
-    <DOI>10.1093/pch/21.4.201</DOI>
-    <kwrd>Adolescents</kwrd>
-    <kwrd>CBT</kwrd>
-    <kwrd>Counselling</kwrd>
-    <kwrd>NRT</kwrd>
-    <kwrd>Smoking cessation</kwrd>
-    <kwrd>Tobacco</kwrd>
-  </statement>
-  <statement>
-    <name>Meeting the needs of adolescent parents and their children</name>
-    <shortlink>adolescent-parents</shortlink>
-    <posted>06-Jun-16</posted>
-    <Reaffirmed>29-Oct-24</Reaffirmed>
-    <updated />
-    <hasupdates>no</hasupdates>
-    <changed>18-Nov-16</changed>
-    <Committee>Adolescent Health Committee</Committee>
-    <DOI>10.1093/pch/21.5.273</DOI>
-    <kwrd>Adolescent mothers</kwrd>
-    <kwrd>Adolescent parenting</kwrd>
-    <kwrd>Social determinants of health</kwrd>
-    <kwrd>Social inequities</kwrd>
-    <kwrd>Teen pregnancy</kwrd>
-  </statement>
-  <statement>
-    <name>An update to the Greig Health Record: Preventive health care visits for children and adolescents aged 6 to 17 years – Technical report</name>
-    <shortlink>greig-health-record-technical-report</shortlink>
-    <posted>06-Jun-16</posted>
-    <Reaffirmed>01-Mar-22</Reaffirmed>
-    <updated />
-    <hasupdates>no</hasupdates>
-    <changed>02-Mar-22</changed>
-    <Committee>Community Paediatrics Committee</Committee>
-    <DOI>10.1093/pch/21.5.265</DOI>
-    <kwrd />
-  </statement>
-  <statement>
-    <name>An update to the Greig Health Record: Executive summary</name>
-    <shortlink>greig-executive-summary</shortlink>
-    <posted>06-Jun-16</posted>
-    <Reaffirmed>01-Mar-22</Reaffirmed>
-    <updated />
-    <hasupdates>no</hasupdates>
-    <changed>02-Mar-22</changed>
-    <Committee>Community Paediatrics Committee</Committee>
-    <DOI />
-    <kwrd>Adolescents</kwrd>
-    <kwrd>Children</kwrd>
-    <kwrd>Counselling</kwrd>
-    <kwrd>Evidence-based practice</kwrd>
-    <kwrd>Forms and records</kwrd>
-    <kwrd>Preventive health services</kwrd>
-    <kwrd>Primary prevention</kwrd>
-    <kwrd>Screening</kwrd>
   </statement>
   <statement>
     <name>Caring for children and youth from Canadian military families: Special considerations</name>
@@ -453,34 +372,6 @@
     <kwrd>TGW</kwrd>
   </statement>
   <statement>
-    <name>Use of high-flow nasal cannula oxygen therapy in infants and children</name>
-    <shortlink>nasal-cannula</shortlink>
-    <posted>09-May-18</posted>
-    <Reaffirmed />
-    <updated />
-    <hasupdates>no</hasupdates>
-    <changed>12-Feb-20</changed>
-    <Committee>Acute Care Committee</Committee>
-    <DOI>10.1093/pch/pxy142 </DOI>
-    <kwrd>Heated humidified high-flow nasal cannula</kwrd>
-    <kwrd>Paediatric</kwrd>
-  </statement>
-  <statement>
-    <name>Immunization of the immunocompromised child: Key principles</name>
-    <shortlink>immunization-of-the-immunocompromised-child-key-principles</shortlink>
-    <posted>11-May-18</posted>
-    <Reaffirmed>11-Jan-24</Reaffirmed>
-    <updated />
-    <hasupdates>no</hasupdates>
-    <changed>11-Jan-24</changed>
-    <Committee>Infectious Diseases and Immunization Committee</Committee>
-    <DOI>10.1093/pch/pxx180</DOI>
-    <kwrd>Immunocompromise</kwrd>
-    <kwrd>Immunization</kwrd>
-    <kwrd>Paediatrics</kwrd>
-    <kwrd>Vaccines</kwrd>
-  </statement>
-  <statement>
     <name>Decision-making around gastrostomy tube feeding in children with neurologic impairment: Engaging effectively with families</name>
     <shortlink>gastrostomy-tube-feeding</shortlink>
     <posted>11-May-18</posted>
@@ -553,20 +444,6 @@
     <kwrd>Fever</kwrd>
     <kwrd>Travel health</kwrd>
     <kwrd>Tropical disease</kwrd>
-  </statement>
-  <statement>
-    <name>Potential strategies to improve childhood immunization rates in Canada</name>
-    <shortlink>strategies-to-improve-childhood-immunization</shortlink>
-    <posted>18-Jul-18</posted>
-    <Reaffirmed>11-Jan-24</Reaffirmed>
-    <updated>22-Jan-25</updated>
-    <hasupdates>yes</hasupdates>
-    <changed>24-Jan-25</changed>
-    <Committee>Infectious Diseases and Immunization Committee</Committee>
-    <DOI>10.1093/pch/pxy052 </DOI>
-    <kwrd>Immunization</kwrd>
-    <kwrd>Immunization mandate</kwrd>
-    <kwrd>Immunization programs</kwrd>
   </statement>
   <statement>
     <name>Imaging the term neonatal brain</name>
@@ -664,66 +541,6 @@
     <kwrd>vaccine uptake</kwrd>
   </statement>
   <statement>
-    <name>The use of antiviral drugs for influenza: Guidance for practitioners</name>
-    <shortlink>antiviral-drugs-for-influenza</shortlink>
-    <posted>09-Oct-18</posted>
-    <Reaffirmed>11-Jan-24</Reaffirmed>
-    <updated />
-    <hasupdates>no</hasupdates>
-    <changed>11-Jan-24</changed>
-    <Committee>Infectious Diseases and Immunization Committee</Committee>
-    <DOI>10.1093/pch/pxy148</DOI>
-    <kwrd>Antiviral therapy</kwrd>
-    <kwrd>Children</kwrd>
-    <kwrd>Influenza</kwrd>
-    <kwrd>Neuraminidase inhibitors</kwrd>
-  </statement>
-  <statement>
-    <name>ADHD in children and youth: Part 1—Etiology, diagnosis, and comorbidity</name>
-    <shortlink>adhd-etiology-diagnosis-and-comorbidity</shortlink>
-    <posted>24-Oct-18</posted>
-    <Reaffirmed>11-Jan-24</Reaffirmed>
-    <updated />
-    <hasupdates>no</hasupdates>
-    <changed>11-Jan-24</changed>
-    <Committee>Mental and Neurodevelopmental Health Committee</Committee>
-    <DOI>10.1093/pch/pxy109</DOI>
-    <kwrd>Attention-deficit hyperactivity disorder</kwrd>
-    <kwrd>Comorbidity</kwrd>
-    <kwrd>Diagnosis</kwrd>
-    <kwrd>Etiology</kwrd>
-  </statement>
-  <statement>
-    <name>ADHD in children and youth: Part 2—Treatment</name>
-    <shortlink>adhd-2-treatment</shortlink>
-    <posted>24-Oct-18</posted>
-    <Reaffirmed>11-Jan-24</Reaffirmed>
-    <updated />
-    <hasupdates>yes</hasupdates>
-    <changed>11-Jan-24</changed>
-    <Committee>Mental and Neurodevelopmental Health Committee</Committee>
-    <DOI>10.1093/pch/pxy113</DOI>
-    <kwrd>ADHD</kwrd>
-    <kwrd>Adverse effects</kwrd>
-    <kwrd>Combined interventions</kwrd>
-    <kwrd>Medication management</kwrd>
-  </statement>
-  <statement>
-    <name>ADHD in children and youth: Part 3—Assessment and treatment with comorbid ASD, ID, or prematurity</name>
-    <shortlink>adhd-comorbid-asd-id-or-prematurity</shortlink>
-    <posted>24-Oct-18</posted>
-    <Reaffirmed>11-Jan-24</Reaffirmed>
-    <updated />
-    <hasupdates>no</hasupdates>
-    <changed>11-Jan-24</changed>
-    <Committee>Mental and Neurodevelopmental Health Committee</Committee>
-    <DOI>10.1093/pch/pxy111</DOI>
-    <kwrd>Autism</kwrd>
-    <kwrd>ADHD</kwrd>
-    <kwrd>Intellectual disability</kwrd>
-    <kwrd>Prematurity</kwrd>
-  </statement>
-  <statement>
     <name>Diagnosis and management of typical, newly diagnosed primary immune thrombocytopenia (ITP) of childhood</name>
     <shortlink>immune-thrombocytopenia</shortlink>
     <posted>26-Oct-18</posted>
@@ -766,21 +583,6 @@
     <kwrd>Blood-borne infections</kwrd>
     <kwrd>Children</kwrd>
     <kwrd>Needle-stick injuries</kwrd>
-  </statement>
-  <statement>
-    <name>Infection prevention and control in paediatric office settings</name>
-    <shortlink>infection-prevention-and-control-in-paediatric-office-settings</shortlink>
-    <posted>19-Nov-18</posted>
-    <Reaffirmed>11-Jan-24</Reaffirmed>
-    <updated />
-    <hasupdates>no</hasupdates>
-    <changed>11-Jan-24</changed>
-    <Committee>Infectious Diseases and Immunization Committee</Committee>
-    <DOI>10.1093/pch/pxy117</DOI>
-    <kwrd>Ambulatory</kwrd>
-    <kwrd>Infection control</kwrd>
-    <kwrd>Infection transmission</kwrd>
-    <kwrd>Paediatric office</kwrd>
   </statement>
   <statement>
     <name>Facilitating discharge from hospital of the healthy term infant</name>
@@ -871,18 +673,6 @@
     <kwrd>Infants</kwrd>
     <kwrd>Ondansetron</kwrd>
     <kwrd>Vomiting</kwrd>
-  </statement>
-  <statement>
-    <name>A case-based update of PALS: Paediatric basic and advanced life-support guidelines</name>
-    <shortlink>paediatric-basic-advanced-life-support</shortlink>
-    <posted>19-Dec-18</posted>
-    <Reaffirmed />
-    <updated />
-    <hasupdates>no</hasupdates>
-    <changed>05-May-21</changed>
-    <Committee>Acute Care Committee</Committee>
-    <DOI />
-    <kwrd />
   </statement>
   <statement>
     <name>Timing of introduction of allergenic solids for infants at high risk</name>
