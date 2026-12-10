@@ -105,7 +105,7 @@
   <statement ID="preventing-choking-suffocation-children">
     <update />
   </statement>
-  <statement ID="sychosocial-child-adolescent-obesity">
+  <statement ID="psychosocial-child-adolescent-obesity">
     <update />
   </statement>
   <statement ID="kangaroo-care-for-preterm-infant">
@@ -139,7 +139,7 @@
     <update />
   </statement>
   <statement ID="child-and-youth-injury-prevention">
-    <update Date="2021-11-30">Changes the reccomended resource "Alberta Centre for Injury Control and Research (ACICR)" to "Injury Prevention Centre"</update>
+    <update Date="2021-11-30">Changes the recommended resource "Alberta Centre for Injury Control and Research (ACICR)" to "Injury Prevention Centre"</update>
   </statement>
   <statement ID="bodychecking-ice-hockey">
     <update />
@@ -342,12 +342,12 @@
     <update />
   </statement>
   <statement ID="head-lice">
-    <update Date="2023-11-08">Removed prices from treatment options, as signficantly out of date.</update>
-    <update Date="2025-20-03">Corrects age range for pyrethrins from ≥2 months to ≥2 years.</update>
+    <update Date="2023-11-08">Removed prices from treatment options, as significantly out of date.</update>
+    <update Date="2025-03-20">Corrects age range for pyrethrins from ≥2 months to ≥2 years.</update>
   </statement>
   <statement ID="the-prevention-of-firearm-injuries-in-canadian-youth">
     <update Date="2018-04-16">Posted</update>
-    <update Date="2022-06-20">Corrected the maximum projectile velocity for gun to not be considrered a firearm in the Firearms Act to 152 m/s from 182 m/s.</update>
+    <update Date="2022-06-20">Corrected the maximum projectile velocity for gun to not be considered a firearm in the Firearms Act to 152 m/s from 182 m/s.</update>
   </statement>
   <statement ID="rapid-response-systems-for-paediatrics">
     <update />
@@ -459,7 +459,7 @@
         </ul>
     ]]></update>
     <update Date="2024-03-18">Signficantly updates Table 3 and other information on medication options.</update>
-    <update Date="2024-5-27">Clarifies anti-HBs “non-protective” as less than 40 mIU/ml.</update>
+    <update Date="2024-05-27">Clarifies anti-HBs “non-protective” as less than 40 mIU/ml.</update>
   </statement>
   <statement ID="infection-prevention-and-control-in-paediatric-office-settings">
     <update />
@@ -487,9 +487,9 @@
   <statement ID="acute-hyponatremia-in-hospitalized-children-and-youth">
     <update Date="2024-07-15"><![CDATA[
         <ul>
-        <li>Removes D51/2NS from fluid recommendations throughout statement, and adds RL or plasmalyte as options/li>
-        <li>Suggests RL or plasmalyte instead of 1/2NS to reduce risk of hyperchloremic metabolic acidosis/li>
-        <li>Adds plasmalyte to Table 2/li>
+        <li>Removes D51/2NS from fluid recommendations throughout statement, and adds RL or plasmalyte as options</li>
+        <li>Suggests RL or plasmalyte instead of 1/2NS to reduce risk of hyperchloremic metabolic acidosis</li>
+        <li>Adds plasmalyte to Table 2</li>
         </ul>
     ]]></update>
   </statement>
@@ -684,7 +684,7 @@
     <update />
   </statement>
   <statement ID="protecting-children-and-adolescents-against-the-risks-of-vaping">
-    <update Date="2026-11-25">Noted vaping use pleateuing since 2019 and softens the language around safety and effectivness concerns with bupropion and varenicline.</update>
+    <update Date="2026-11-25">Noted vaping use plateauing since 2019 and softens the language around safety and effectiveness concerns with bupropion and varenicline.</update>
   </statement>
   <statement ID="non-ige-mediated-food-allergy-evaluation-and-management">
     <update />
@@ -708,7 +708,7 @@
         </ul>
     ]]></update>
     <update Date="2021-11-08">Significant reference revision</update>
-    <update Date="2021-12-08">Changed title to specify 12 years and older, and added an addednum on risk of mycarditis and pericarditis based on updated NACI guidelines.</update>
+    <update Date="2021-12-08">Changed title to specify 12 years and older, and added an addendum on risk of myocarditis and pericarditis based on updated NACI guidelines.</update>
   </statement>
   <statement ID="adrenal-suppression">
     <update />
@@ -760,7 +760,7 @@
     <update Date="2022-03-18">Clarified that it would be reasonable to give IM oxytocin without waiting for cord clamping in preterm births with low risk of post-partum hemorrhage</update>
   </statement>
   <statement ID="managing-critical-drug-shortages">
-    <update Date="2023-01-10">Corrected table to move Penicillin VK under GAS pharyngitis insteaad of AOM</update>
+    <update Date="2023-01-10">Corrected table to move Penicillin VK under GAS pharyngitis instead of AOM</update>
   </statement>
   <statement ID="current-recommendations-for-management-of-paediatric-diabetic-ketoacidosis">
     <update Date="2023-01-09"><![CDATA[
@@ -772,7 +772,7 @@
     <update Date="2023-05-09">Increased potassium threshold for starting insulin infusion to 3.3 mmol/L from 3.0 mmol/L</update>
   </statement>
   <statement ID="sport-related-concussion-and-bodychecking">
-    <update Date="2023-02-17">Changed return to play/sport guideline links from parachute.ca to pedsconcussion.com. Previously linked guidelines avaliable at https://parachute.ca/wp-content/uploads/2019/06/Return-to-School-Strategy.pdf and https://parachute.ca/wp-content/uploads/2019/06/Return-to-Sport-Strategy.pdf</update>
+    <update Date="2023-02-17">Changed return to play/sport guideline links from parachute.ca to pedsconcussion.com. Previously linked guidelines available at https://parachute.ca/wp-content/uploads/2019/06/Return-to-School-Strategy.pdf and https://parachute.ca/wp-content/uploads/2019/06/Return-to-Sport-Strategy.pdf</update>
   </statement>
   <statement ID="gene-based-drug-therapy-in-children">
     <update Date="2023-03-14">Removed a statement about results not being replicated in children's studies in the mental health section of pharmacogenetics studies.</update>
